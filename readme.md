@@ -24,8 +24,7 @@ Zentrale Kanzleilösung auf Basis von Python / Tkinter mit gemeinsamem Kern (`si
 ```text
 si/
 ├── si_core/          # Gemeinsamer Kern (Konfiguration, Repositories, Offline-Store, Vorlagen, RVG, Zins)
-├── web/              # Website für 6078.de (index.html, hilfe.html, impressum.html, datenschutz.html, style.css)
-└── ...               # Weitere Arbeits- und Hilfsskripte (u. a. SokoIur_Akte_Hilfe.html)
+├── Akte/              # Eigentlicher SokoIur Programmcode für die einzelnen Module
 ```
 
 * **Konfiguration & Status:** Arbeitsplatzbezogen in `%APPDATA%\SokoIur\lokal.siu`, kanzleiweit in `netz.siu` sowie Verbindungsstatus in `%APPDATA%\SokoIur\systemstatus.json`.
@@ -45,10 +44,9 @@ si/
 
 ## Dokumentation
 
-Das ausführliche Handbuch liegt in `SokoIur_Akte_Hilfe.html` (und auf `6078.de` unter `hilfe.html` inline eingebettet).
+Das ausführliche Handbuch liegt in `SokoIur_Akte_Hilfe.html` (und auf `6078.de` ).
 
 ## Anbieter, Lizenz & Rechtliches
 
 * **Anbieter / Distribution:** Ursula Sokolowski EDV, Offenbacher Str. 99, 63263 Neu-Isenburg (`SokoIur@6078.de`)
-* **B2B-Hinweise & AGB:** [https://erech.6078.de/agb.html](https://erech.6078.de/agb.html)
 * **Haftungsausschluss:** Die Nutzung erfolgt auf eigene Verantwortung; eine Gewährleistung für inhaltliche, technische, steuerliche oder behördliche Anerkennung wird ausgeschlossen.
